@@ -1,37 +1,27 @@
-<h1 align="center">Hi 👋, I'm Nic</h1>
-<h3 align="center">Software Engineer at @100Devs</h3>
+# Hi, I'm Nic Ledoux.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nicledoux&label=Profile%20views&color=0e75b6&style=flat" alt="nicledoux" /> </p>
+I'm a software engineer and digital projects editor in Flagstaff, Arizona, finishing a Master's in Computer Science at Ball State. I took the long way here, through the Army and restaurant kitchens. My day job is managing digital publishing for Furniture World magazine. This year I built an AI workflow there that cut the time to edit a press release from 10-15 minutes to about 5, and a person still reviews every one.
 
-<p align="left"> <a href="[https://twitter.com/nicholasledoux5](https://bsky.app/profile/nicledoux.bsky.social)" target="blank"><img src="https://img.shields.io/twitter/follow/NicLedoux?logo=bluesky&style=for-the-badge" alt="@NicLedoux" /></a> </p>
+My portfolio is at [nicledoux.dev](https://nicledoux.dev).
 
-- 🔭 I’m currently working on [my portfolio.](https://nicledoux.com/)
+## What I've been working on
 
-- 🌱 I’m currently learning **JavaScript & Python**
+**[Mise](https://github.com/NicLedoux/mise)** is a recipe sharing app I built for my full-stack class. When someone posts a new recipe, everyone on the site gets a notice right away. It uses React, Express, MongoDB, and Socket.IO.
 
-- 👨‍💻 All of my projects are available at [https://nicledoux.com/](https://nicledoux.com/)
+**[NASA Picture of the Day 2.0](https://nicledoux.dev/projects/nasa-apod/)** replaces an app I made in 2022. It broke when NASA retired the API behind it, so I rebuilt it on Cloudflare Workers. It keeps its own copy of each day's entry, and if NASA goes down, it shows the most recent one it has.
 
-- 💬 Ask me about **HTML, CSS, JavaScript and Python**
+**[Homelab](https://github.com/NicLedoux/homelab)** is the home network and self-hosted apps I run on Proxmox and Docker, documented with the real configs.
 
-- 📫 How to reach me **contact@NicLedoux.com**
+**[nicledoux.dev](https://github.com/NicLedoux/nicledoux.dev)** is the portfolio itself, built with Astro and TypeScript. Every change goes through accessibility and page speed checks before it goes live.
 
-- 📄 Know about my experiences [https://nicledoux.com/assets/NicLedouxResume.pdf](https://nicledoux.com/assets/NicLedouxResume.pdf)
+## What I use
 
-- ⚡ Fun fact: **Ledoux** (pronounced leh-doo) is a popular French Canadian surname. It translates to "The Sweet" 
+- **Most days:** JavaScript, Python, HTML, CSS, Git, Linux, Docker
+- **Data work:** Pandas, NumPy, scikit-learn
+- **Newer to me:** TypeScript, React, Node, Express, MongoDB, Cloudflare Workers
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/nicledoux" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="@nicledoux" height="30" width="40" /></a>
-<a href="https://dev.to/nicledoux" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="nicledoux" height="30" width="40" /></a>
-<a href="https://twitter.com/nicholasledoux5" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Bluesky_Logo.svg/330px-Bluesky_Logo.svg.png" alt="nicholasledoux5" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nicholasledoux" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nicholas ledoux" height="30" width="40" /></a>
-<a href="https://instagram.com/nicledouxphotos" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nicledouxphotos" height="30" width="40" /></a>
-  <a href="https://www.codewars.com/users/NicLedoux" target="blank"><img align="center" src="https://docs.codewars.com/logo.svg" alt="nicledoux" height="30" /></a>
-</p>
+## Say hi
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </p>
+Email me at [info@nicledoux.dev](mailto:info@nicledoux.dev), or find me on [LinkedIn](https://www.linkedin.com/in/NicholasLedoux) and [Bluesky](https://bsky.app/profile/nicledoux.bsky.social). My [résumé](https://nicledoux.dev/NicLedouxResume.pdf) is here too. I also photograph landscapes across the American West, and those are on [Instagram](https://www.instagram.com/nicledouxphotos/).
 
-<p align="center">
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=nicledoux&show_icons=true&locale=en" alt="nicledoux" /></p><p align="center"><a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nicledoux&" alt="nicledoux" /></a>
-</p>
+And it's pronounced leh-doo.
